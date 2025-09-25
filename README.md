@@ -63,7 +63,7 @@ A Python implementation of the classic Pong game demonstrating game development 
 ### Installation
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/hsivasambu/pong-game
 cd pong-game
 ```
 
